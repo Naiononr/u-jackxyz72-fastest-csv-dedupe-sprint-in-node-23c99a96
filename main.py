@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Revision one: one pass, one Set, no copies of the file.
+# Revision two: header once, first occurrence wins, order kept.
 # Fastest CSV Dedupe Sprint in Node — make.fun entry by @nai-one.
 # The program holds a small field of original candidate texts, grades
 # each one against the contest's published brief (required elements,
