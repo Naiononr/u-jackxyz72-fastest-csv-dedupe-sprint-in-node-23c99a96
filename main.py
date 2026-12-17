@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Fastest CSV Dedupe Sprint in Node (make.fun).
+"""
+Batch: heartbeat 2026-12-17 07:21 WIB.Fastest CSV Dedupe Sprint in Node (make.fun).
 
 Writes ONE text (at most 1000 characters, English, no trailing newline)
 to /output/entry.txt (or $OUTPUT_DIR/entry.txt, else ./output/entry.txt).
